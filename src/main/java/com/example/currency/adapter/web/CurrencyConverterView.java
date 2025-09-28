@@ -10,15 +10,15 @@ import com.vaadin.flow.component.orderedlayout.HorizontalLayout;
 import com.vaadin.flow.component.orderedlayout.VerticalLayout;
 import com.vaadin.flow.component.textfield.BigDecimalField;
 import com.vaadin.flow.component.textfield.TextField;
+import com.vaadin.flow.router.PageTitle;
 import com.vaadin.flow.router.Route;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import org.springframework.stereotype.Component;
 
 import java.math.BigDecimal;
 
-@Route("api/converter")
-@Component
+@Route("")
+@PageTitle("Currency Converter")
 public class CurrencyConverterView extends VerticalLayout {
     private static final Logger logger = LoggerFactory.getLogger(CurrencyConverterView.class);
     private final CurrencyConversionService conversionService;
